@@ -1,14 +1,14 @@
 # Content Pillars
 
-How to identify the categories your content lives in — and build a steady stream of ideas from each one so you're never starting from nothing.
+How to identify the categories your content lives in, and build a steady stream of ideas from each one so you're never starting from nothing.
 
 ---
 
 ## What content pillars are (and why they matter)
 
-A content pillar is a recurring theme your account posts about consistently. Most small business accounts that feel scattered are posting reactively — whatever comes to mind, whenever they remember to post. Accounts that feel authoritative are almost always working from a defined set of pillars, whether they've named them or not.
+A content pillar is a recurring theme your account posts about consistently. Most small business accounts that feel scattered are posting reactively: whatever comes to mind, whenever they remember to post. Accounts that feel authoritative are almost always working from a defined set of pillars, whether they've named them or not.
 
-Pillars do two things. First, they give your audience a reason to follow you — they know what they're going to get. Second, they give you a system for generating ideas. Instead of asking "what should I post today?" you ask "what's a post I could write under Pillar 3 this week?" That's a much easier question.
+Pillars do two things. First, they give your audience a reason to follow you: they know what they're going to get. Second, they give you a system for generating ideas. Instead of asking "what should I post today?" you ask "what's a post I could write under Pillar 3 this week?" That's a much easier question.
 
 ---
 
@@ -16,7 +16,7 @@ Pillars do two things. First, they give your audience a reason to follow you —
 
 Three to five. More than five and it stops feeling cohesive. Fewer than three and the content gets repetitive.
 
-A common mistake is making every pillar about your services. One or two pillars should be directly about what you sell. The rest should be about the world your clients live in — their problems, their wins, their questions, their industry.
+A common mistake is making every pillar about your services. One or two pillars should be directly about what you sell. The rest should be about the world your clients live in: their problems, their wins, their questions, their industry.
 
 ---
 
@@ -40,7 +40,7 @@ Share your opinion on something relevant to your industry or your clients' world
 Ask questions, celebrate others, respond to what's happening in your industry or your clients' lives. This pillar builds relationships.
 
 **Promotional**
-Talk directly about your services, offers, and how to work with you. This pillar drives action. Keep it to roughly 20% of your content — one in five posts.
+Talk directly about your services, offers, and how to work with you. This pillar drives action. Keep it to roughly 20% of your content: one in five posts.
 
 ---
 
@@ -56,7 +56,7 @@ Based on this, suggest 3-5 content pillars with:
 - A one-sentence description of what it covers
 - Three example post ideas under each pillar
 
-Make the post ideas specific to my type of business, not generic. Avoid pillar names like "Educational" or "Promotional" — give each one a name that reflects my brand.
+Make the post ideas specific to my type of business, not generic. Avoid pillar names like "Educational" or "Promotional": give each one a name that reflects my brand.
 ```
 
 ---
@@ -68,9 +68,9 @@ Once your pillars are defined, use this prompt to stock up on ideas:
 ```
 Here are my content pillars:
 
-Pillar 1: [Name] — [Description]
-Pillar 2: [Name] — [Description]
-Pillar 3: [Name] — [Description]
+Pillar 1: [Name] - [Description]
+Pillar 2: [Name] - [Description]
+Pillar 3: [Name] - [Description]
 [Add more if applicable]
 
 Generate 20 social media post ideas distributed across these pillars. For each idea, include:
@@ -78,7 +78,7 @@ Generate 20 social media post ideas distributed across these pillars. For each i
 - A one-line description of the post angle
 - The emotion or reaction you want the reader to have
 
-My audience is [describe them]. My tone is [describe your tone]. Do not write the full posts — just the ideas.
+My audience is [describe them]. My tone is [describe your tone]. Do not write the full posts, just the ideas.
 ```
 
 ---
@@ -104,7 +104,7 @@ Once you have your pillars defined, create a simple reference you can paste into
 
 ---
 
-Save this alongside your brand voice document. When you use the platform prompts in `platform-prompts.md`, you'll paste both — the brand voice reference and your pillar list — at the start of the session.
+Save this alongside your brand voice document. When you use the platform prompts in `platform-prompts.md`, you'll paste both (the brand voice reference and your pillar list) at the start of the session.
 
 ---
 
@@ -127,5 +127,5 @@ Review your pillars every 90 days. They should evolve as your business does.
 
 ---
 
-*Part of the [Pro-How Social Content System](https://pro-how.com)*
+*Part of the [Pro-How AI Social Content System](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*

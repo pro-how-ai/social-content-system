@@ -14,7 +14,7 @@ Here are my content pillars: [paste your pillar list]
 Use both throughout this session.
 ```
 
-Then paste whichever prompt you need. You don't have to reload the brand voice and pillars for each prompt — once per session is enough.
+Then paste whichever prompt you need. You don't have to reload the brand voice and pillars for each prompt, once per session is enough.
 
 ---
 
@@ -35,9 +35,9 @@ Write a LinkedIn post that teaches my audience one practical thing about [topic]
 
 Format:
 - First line: a single sentence that stops the scroll (a counterintuitive statement, a specific number, or a question that creates tension)
-- Body: 4-6 short paragraphs or a short numbered list — whichever fits the content better
+- Body: 4-6 short paragraphs or a short numbered list, whichever fits the content better
 - Close: one sentence that reframes the takeaway or leaves them with something to think about
-- Optional: one low-pressure call to action (not "buy now" — more like "what's your experience with this?")
+- Optional: one low-pressure call to action (not "buy now", more like "what's your experience with this?")
 
 Topic: [your topic]
 Pillar: [which pillar this falls under]
@@ -56,7 +56,7 @@ Write a LinkedIn post based on a real business story with a clear lesson. The st
 - Resolution: what happened and what it taught me (2-3 sentences)
 - Takeaway: the one thing my reader should walk away with (1-2 sentences)
 
-Here's the story I want to tell: [describe the story in rough notes — doesn't need to be polished]
+Here's the story I want to tell: [describe the story in rough notes. It doesn't need to be polished]
 
 Write in my brand voice. Keep it under 250 words. First line must earn the read.
 ```
@@ -81,19 +81,19 @@ Target length: 100-200 words.
 
 Facebook's small business audience tends to be more relationship-oriented than LinkedIn's. They respond to content that feels personal, community-rooted, or directly relevant to a problem they're dealing with right now. Shorter posts tend to outperform long ones here. Conversational language matters more than polished language.
 
-Facebook also rewards posts that get comments — so ending with a genuine question works well.
+Facebook also rewards posts that get comments, so ending with a genuine question works well.
 
 ---
 
 **Prompt: Community-first post**
 
 ```
-Write a Facebook post for a small business audience that feels like something a real person would write — not a brand announcement.
+Write a Facebook post for a small business audience that feels like something a real person would write, not a brand announcement.
 
 Topic: [your topic]
-Goal: [what you want them to do or feel — comment, share, think differently, etc.]
+Goal: [what you want them to do or feel: comment, share, think differently, etc.]
 
-Keep it under 100 words. Conversational tone. End with a question that's easy to answer in one or two words — something that invites anyone, not just your ideal client, to respond.
+Keep it under 100 words. Conversational tone. End with a question that's easy to answer in one or two words: something that invites anyone, not just your ideal client, to respond.
 ```
 
 ---
@@ -104,7 +104,7 @@ Keep it under 100 words. Conversational tone. End with a question that's easy to
 Write a Facebook post that speaks directly to a problem my audience deals with. The problem is [describe it]. I want them to feel understood before I offer any solution.
 
 Structure:
-- Open with a description of the feeling or situation (not the problem itself — the feeling of having the problem)
+- Open with a description of the feeling or situation (not the problem itself, but the feeling of having the problem)
 - Validate it in one sentence
 - Offer one small reframe or insight
 - Optional: soft mention of how I help, only if it fits naturally
@@ -117,7 +117,7 @@ Under 120 words. No jargon. Write like a person, not a business.
 **Prompt: Behind-the-scenes post**
 
 ```
-Write a Facebook post that gives a behind-the-scenes look at [aspect of your work or business]. The goal is to help my audience understand what I actually do and why it matters to them — without it feeling like a sales pitch.
+Write a Facebook post that gives a behind-the-scenes look at [aspect of your work or business]. The goal is to help my audience understand what I actually do and why it matters to them, without it feeling like a sales pitch.
 
 Details to include: [share a few rough details or a moment from your work week]
 
@@ -130,7 +130,7 @@ Keep it warm and specific. Under 100 words. End with something that invites a re
 
 ### Who's on Instagram and what they want
 
-Instagram is visual first, but the caption still matters — especially for small business accounts trying to build a real audience rather than just collect likes. Captions here can be short and punchy or long and story-driven, but they should always have a clear hook in the first line (what's visible before "more").
+Instagram is visual first, but the caption still matters, especially for small business accounts trying to build a real audience rather than just collect likes. Captions here can be short and punchy or long and story-driven, but they should always have a clear hook in the first line (what's visible before "more").
 
 Instagram audiences respond to authenticity, specificity, and content that makes them feel something. Avoid captions that just describe the image. Say something the image can't say on its own.
 
@@ -154,7 +154,7 @@ My audience is [describe them]. My tone is [your tone words]. No more than 5 has
 **Prompt: Story-driven caption (longer post)**
 
 ```
-Write an Instagram caption that tells a short story about [topic or moment]. The story should feel personal and specific — the kind of thing that makes someone stop and think "this person gets it."
+Write an Instagram caption that tells a short story about [topic or moment]. The story should feel personal and specific: the kind of thing that makes someone stop and think "this person gets it."
 
 Structure:
 - Hook: one line that creates curiosity or tension
@@ -199,5 +199,5 @@ Keep the core idea and my brand voice intact. Change the format and language to 
 
 ---
 
-*Part of the [Pro-How Social Content System](https://pro-how.com)*
+*Part of the [Pro-How AI Social Content System](https://pro-how.com)*
 *Learn more about AI-assisted content and business systems at [pro-how.com](https://pro-how.com)*

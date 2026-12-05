@@ -1,12 +1,12 @@
 # Consistency Checklist
 
-A repeatable weekly and monthly process for keeping your social content system running — without letting it take over your schedule.
+A repeatable weekly and monthly process for keeping your social content system running, without letting it take over your schedule.
 
 ---
 
 ## The consistency problem
 
-Posting consistently isn't a discipline problem for most small business owners. It's a systems problem. When posting requires starting from scratch every time — figuring out what to say, how to say it, which platform to post on, whether it sounds right — it becomes the kind of task that gets bumped whenever something more urgent comes up.
+Posting consistently isn't a discipline problem for most small business owners. It's a systems problem. When posting requires starting from scratch every time (figuring out what to say, how to say it, which platform to post on, whether it sounds right), it becomes the kind of task that gets bumped whenever something more urgent comes up.
 
 This checklist turns content into a process. The goal isn't to post every day. It's to make posting something you can do in a predictable block of time, without burning creative energy just to get started.
 
@@ -79,7 +79,7 @@ Keep the ideas specific to my business: [one sentence about what you do and who 
 - [ ] Paste your brand voice document and pillar list
 - [ ] Use the prompts in `platform-prompts.md` to generate drafts
 - [ ] Review each draft: does it sound like you? Is the first line strong? Is the call to action right?
-- [ ] Make edits — always read out loud before approving
+- [ ] Make edits: always read out loud before approving
 
 **Common edits to watch for:**
 - AI tends to over-explain. Cut the last sentence of most posts.
@@ -185,6 +185,6 @@ Results on social media are usually a consistency and patience issue, not a cont
 
 ---
 
-*Part of the [Pro-How Social Content System](https://pro-how.com)*
+*Part of the [Pro-How AI Social Content System](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*
 *Ready to connect your content workflow to a CRM? [pro-how.com/crm-setup-and-ai-integration/](https://pro-how.com/crm-setup-and-ai-integration/)*

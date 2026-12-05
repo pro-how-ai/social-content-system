@@ -1,12 +1,12 @@
 # Brand Voice Template
 
-A one-time setup document that captures how your business sounds — so AI can generate content that actually sounds like you, not like a generic small business account.
+A one-time setup document that captures how your business sounds, so AI can generate content that actually sounds like you, not like a generic small business account.
 
 ---
 
 ## Why this comes first
 
-AI is only as consistent as the instructions you give it. Without a documented brand voice, you'll spend more time editing AI output than you save generating it. With one, you paste it into any prompt and get content that sounds right on the first try — or close to it.
+AI is only as consistent as the instructions you give it. Without a documented brand voice, you'll spend more time editing AI output than you save generating it. With one, you paste it into any prompt and get content that sounds right on the first try, or close to it.
 
 This document is something you build once and reuse forever. Update it as your business evolves.
 
@@ -20,7 +20,7 @@ Work through the sections below. For each one, there's a question to answer your
 
 ### Section 1: Who you are and what you do
 
-Answer this in 2-3 sentences. Be specific. Avoid generic language like "we help businesses grow" — that describes everyone.
+Answer this in 2-3 sentences. Be specific. Avoid generic language like "we help businesses grow": that describes everyone.
 
 **Questions to answer:**
 - What do you actually do, in plain language?
@@ -30,7 +30,7 @@ Answer this in 2-3 sentences. Be specific. Avoid generic language like "we help 
 **If you're stuck, use this AI prompt:**
 
 ```
-I'm a [type of business owner] who helps [specific type of client] with [specific problem or outcome]. I've been doing this for [X years]. Help me write a 2-3 sentence description of what I do that sounds like a real person explaining it at a networking event — not a website header. Avoid buzzwords and vague language.
+I'm a [type of business owner] who helps [specific type of client] with [specific problem or outcome]. I've been doing this for [X years]. Help me write a 2-3 sentence description of what I do that sounds like a real person explaining it at a networking event, not a website header. Avoid buzzwords and vague language.
 ```
 
 ---
@@ -80,7 +80,7 @@ I help [type of client]. They're typically [describe them: industry, business si
 
 ### Section 4: What you believe
 
-Your point of view is what makes your content worth following. This is where you capture the things you say consistently — the opinions, principles, and takes that show up in your work.
+Your point of view is what makes your content worth following. This is where you capture the things you say consistently: the opinions, principles, and takes that show up in your work.
 
 **Questions to answer:**
 - What do most people in your industry get wrong?
@@ -122,7 +122,7 @@ Answer these:
 Once you've worked through the sections above, use this prompt to pull it all together into one reusable document:
 
 ```
-I'm going to give you information about my business and brand voice. Use it to create a brand voice reference document I can paste into future AI prompts. The document should be clear and concise — something an AI can read in under 60 seconds and use to generate on-brand content immediately.
+I'm going to give you information about my business and brand voice. Use it to create a brand voice reference document I can paste into future AI prompts. The document should be clear and concise: something an AI can read in under 60 seconds and use to generate on-brand content immediately.
 
 Here's my information:
 
@@ -147,5 +147,5 @@ That one habit is what makes AI-generated content sound like you instead of ever
 
 ---
 
-*Part of the [Pro-How Social Content System](https://pro-how.com)*
+*Part of the [Pro-How AI Social Content System](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*
